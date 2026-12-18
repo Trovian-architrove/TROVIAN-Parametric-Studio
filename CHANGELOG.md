@@ -1,5 +1,14 @@
 # Release history
 
+## v1.0.1 - Setup and architectural examples
+
+- Running setup with an identical installation now reports **Already installed**. A different DLL, mismatched registration or partial install is left untouched. Fixes [issue #1](https://github.com/Trovian-architrove/TROVIAN-Parametric-Studio/issues/1).
+- The package includes two [architectural studies](https://github.com/Trovian-architrove/TROVIAN-Parametric-Studio/tree/main/examples) and the MIT licence. Watch the [lobby](https://github.com/Trovian-architrove/TROVIAN-Parametric-Studio/blob/main/docs/demos/Lobby.mp4) and [gallery](https://github.com/Trovian-architrove/TROVIAN-Parametric-Studio/blob/main/docs/demos/Gallery.mp4) walkthroughs.
+- Existing v1.0 users can keep their installed add-in. The Revit engine is unchanged. Download the presets separately or extract the new archive.
+- For a fresh installation, extract TrovianStudio-Revit2025-v1.0.1.zip, close Revit 2025 and run Install.cmd. This Windows x64 build is unsigned.
+
+Installer SHA-256: `8fa37b999e8d4c281da08902dfd41ff288910ce87ab6a76833b0877f3bbb3110`
+
 ## v1.0.0 - Revit 2025
 
 Create a perforated screen from a wave, a selected Revit curve, a bitmap, text or one of nine other patterns. Click the preview to move the focus and check the hole count and open area before placement.

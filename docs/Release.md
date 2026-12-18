@@ -1,5 +1,9 @@
 # Maintaining TROVIAN Parametric Studio
 
+## v1.0.1
+
+The setup update retains the tested Revit binary. The installer checks both file identity and manifest registration. See [the changelog](../CHANGELOG.md) for the package checksum.
+
 ## v1.0.0
 
 The original Revit 2025 installer is preserved in downloads. Keep this archive unchanged. For a later release, add a new versioned filename, update the download link and add a changelog entry.

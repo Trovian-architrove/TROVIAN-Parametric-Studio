@@ -1,4 +1,4 @@
-TROVIAN PARAMETRIC STUDIO 1.0.0   /   REVIT 2025   /   WINDOWS x64
+TROVIAN PARAMETRIC STUDIO 1.0.1   /   REVIT 2025   /   WINDOWS x64
 
 1. Extract the whole ZIP into a local folder. Save your work and exit Revit.
 2. Run Install.cmd. This installs for the current user without administrator rights.
@@ -14,6 +14,9 @@ Open %APPDATA%\Autodesk\Revit\Addins\2025 in Explorer. Create a TrovianStudio
 subfolder and put TrovianStudio.dll inside. Copy TrovianStudio.addin to the
 2025 folder. Edit its Assembly value to the full path of the installed DLL.
 To uninstall manually, remove only that manifest and that DLL.
+
+If setup says Already installed, launch Revit without uninstalling.
+The Studio engine remains v1.0. This package updates the installer only.
 
 Use a separate test project first. Save a preset before placing complex patterns.
 Nominal DXFs use mm. Review cut paths and fixing details with your fabricator.
