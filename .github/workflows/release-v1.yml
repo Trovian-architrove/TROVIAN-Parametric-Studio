@@ -1,0 +1,23 @@
+name: Publish Studio v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['downloads/TrovianStudio-Revit2025.zip']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Trovian-architrove/TROVIAN-Parametric-Studio'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the tested installer
+        run: |
+          echo 'f9bfd6747c69a927ba9c1b77ff7e39f0dff4854ac2b166acc9e108bf2ff41659  downloads/TrovianStudio-Revit2025.zip' | sha256sum --check
+      - name: Publish versioned installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 downloads/TrovianStudio-Revit2025.zip --target "$GITHUB_SHA" --title "TROVIAN Parametric Studio v1.0.0 for Revit 2025" --notes-file CHANGELOG.md

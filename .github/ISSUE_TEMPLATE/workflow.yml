@@ -1,0 +1,22 @@
+name: Suggest an improvement
+description: Share a design workflow that could be easier.
+title: "[Workflow] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you designing?
+      description: Describe the task without confidential project details.
+    validations:
+      required: true
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: Which step got in the way?
+      description: Include your current workaround if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good result look like?

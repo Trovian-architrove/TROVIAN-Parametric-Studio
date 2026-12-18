@@ -1,0 +1,30 @@
+name: Report a problem
+description: Help reproduce a problem with installation, geometry or exports.
+title: "[Bug] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Revit build and Studio version
+      placeholder: "Revit 2025.3, Studio 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options: [Installation, Ribbon, Preview, Placement, Update, Presets, DXF, CSV, Other]
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the pattern, panel size, pitch and diameter settings when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Include the exact error if present. Remove client information and file paths before attaching screenshots. Image presets embed a copy of the sampled artwork.
+    validations:
+      required: true

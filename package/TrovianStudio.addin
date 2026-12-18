@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>TROVIAN Parametric Studio</Name>
+    <Assembly>TrovianStudio\TrovianStudio.dll</Assembly>
+    <AddInId>4187b752-6897-44b3-8bd6-860d791fab1f</AddInId>
+    <FullClassName>Trovian.App</FullClassName>
+    <VendorId>TRVN</VendorId>
+    <VendorDescription>TROVIAN | Talha Khan</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,20 @@
+TROVIAN PARAMETRIC STUDIO 1.0.0   /   REVIT 2025   /   WINDOWS x64
+
+1. Extract the whole ZIP into a local folder. Save your work and exit Revit.
+2. Run Install.cmd. This installs for the current user without administrator rights.
+3. Start Revit 2025. This build is unsigned. Only load it if you trust the source.
+4. In a project, open a plan with a work plane. Clear selection.
+5. Choose TROVIAN > Pattern Studio, then Place in Revit. Pick the lower left corner.
+6. Open a 3D view or front elevation. The screen stands in XZ facing negative Y.
+7. Select a generated panel and reopen the command to update its whole run.
+8. For removal, exit Revit and run Uninstall.cmd. Existing model geometry remains.
+
+If the .NET 8 setup program cannot start, use the manual installation.
+Open %APPDATA%\Autodesk\Revit\Addins\2025 in Explorer. Create a TrovianStudio
+subfolder and put TrovianStudio.dll inside. Copy TrovianStudio.addin to the
+2025 folder. Edit its Assembly value to the full path of the installed DLL.
+To uninstall manually, remove only that manifest and that DLL.
+
+Use a separate test project first. Save a preset before placing complex patterns.
+Nominal DXFs use mm. Review cut paths and fixing details with your fabricator.
+See Guide.md for examples, controls and limitations.
